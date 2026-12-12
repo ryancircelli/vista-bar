@@ -2,6 +2,21 @@
 
 A Windows Vista / Windows 7 Aero taskbar, Start menu, and notification area for macOS, built in Swift with AppKit and SwiftUI.
 
+![Vista Bar taskbar](docs/screenshots/taskbar.png)
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/start-menu.png" alt="Start Menu" width="380"><br><sub><b>Start Menu &amp; Glass Orb</b></sub></td>
+    <td align="center"><img src="docs/screenshots/control-center.png" alt="Control Center Flyout" width="380"><br><sub><b>Control Center Flyout</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/calendar.png" alt="Clock and Calendar Flyout" width="380"><br><sub><b>Clock &amp; Calendar Flyout</b></sub></td>
+    <td align="center"><img src="docs/screenshots/settings.png" alt="Taskbar Settings" width="380"><br><sub><b>Live Taskbar Settings</b></sub></td>
+  </tr>
+</table>
+
 ## Features
 
 - **Glass Taskbar & Live Settings**: Choose between **Aero glass** (blurred, color-saturated backdrop), **Liquid Glass** (macOS 26+), and **Classic** (opaque dark Aero). Darkness, blur radius, and saturation are adjustable live for the taskbar and Start orb independently via right-click → **Taskbar settings…**
