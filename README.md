@@ -2,18 +2,21 @@
 
 A Windows Vista / Windows 7 Aero taskbar, Start menu, and notification area for macOS, built in Swift with AppKit and SwiftUI.
 
-![Vista Bar taskbar](docs/screenshots/taskbar.png)
+![Vista Bar full taskbar with active Now Playing controls](docs/screenshots/taskbar.png)
 
 ## Screenshots
 
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/start-menu.png" alt="Start Menu" width="380"><br><sub><b>Start Menu &amp; Glass Orb</b></sub></td>
-    <td align="center"><img src="docs/screenshots/control-center.png" alt="Control Center Flyout" width="380"><br><sub><b>Control Center Flyout</b></sub></td>
+    <td align="center"><img src="docs/screenshots/settings.png" alt="Taskbar Settings" width="340"><br><sub><b>Live Taskbar Settings</b></sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="docs/screenshots/control-center.png" alt="Control Center Flyout" width="380"><br><sub><b>Control Center Flyout</b></sub></td>
     <td align="center"><img src="docs/screenshots/calendar.png" alt="Clock and Calendar Flyout" width="380"><br><sub><b>Clock &amp; Calendar Flyout</b></sub></td>
-    <td align="center"><img src="docs/screenshots/settings.png" alt="Taskbar Settings" width="380"><br><sub><b>Live Taskbar Settings</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="docs/screenshots/now-playing.png" alt="Now Playing Flyout" width="480"><br><sub><b>Now Playing Widget &amp; Flyout</b></sub></td>
   </tr>
 </table>
 
